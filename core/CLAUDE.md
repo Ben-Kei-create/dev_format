@@ -23,6 +23,7 @@
 ## 設計・デザイン
 - 詳細設計書(`docs/design_brief.md`)と参考画像は出発点。より良い方向なら採用してよい。「変更不可」は変えない。小さな逸脱は `deviation_log.md` に記録、大きな逸脱(コンセプト、ターゲット、名前、収益化、主要機能)は実装前に確認。参考画像は雰囲気にとどめ、構成・素材・ロゴ・キャラクターを真似しない。
 - 優先順位: 審査・安全 > 変更不可 > 3つの縛り(Era / Rule / Voice) > ダイス > その他。ダイスの出目は自分で決めない。
+- **デザインを作る時は、先に `philosophy/design_references.md`**(frontend-design の2段階の進め方、Liquid Glass UI(Web 部品)の使い方)。
 - 差別化 `growth/launch_playbook.md`、デザイン `philosophy/design_principles.md`、技術 `philosophy/tech_standards.md`。フォントは `philosophy/fonts.md` の固定リスト(日本語6種・英語5種)のみ。
 - 姉妹アプリ・仕組みの再利用は歓迎するが、体験・見た目・名前を明確に変え、単体で独立した価値を持たせる(4.3 対策)。
 
