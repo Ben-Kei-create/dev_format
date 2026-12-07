@@ -5,3 +5,4 @@
 - 起動時アニメーションの実装は `modes/launch_animation.md` の「実装の指針(iOS / SwiftUI)」。
 - スクリーンショット用の撮影モード(`-SCREENSHOT_MODE`)は、`appstore/screenshots.md`(Apple 側)に従う。
 - デザインシステム(Astryx など外部のもの)を使う案が出た時は `workflow/astryx_tokens.md`。既定は丸ごと採用せず、トークンの考え方だけ借りる。
+- ガラスの素材(Liquid Glass)は `workflow/liquid_glass.md`。標準部品を使い、独自の背景を減らし、使いすぎず、ガラスの外で差をつける。
